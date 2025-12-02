@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name          refresh
+// @name          osm open servers
 // @namespace     http://tampermonkey.net/
 // @version       2025-11-25
 // @description   执行自动化登录流程：搜索IP、点击SSH、点击立即登录。
